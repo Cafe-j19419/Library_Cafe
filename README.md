@@ -1,5 +1,5 @@
 これはCafe_j19419の競技プログラミングライブラリリポジトリです。
-ソースコードの多くはICPC2026のために作成またはインターネットから集めました。
+ソースコードの多くはICPC2026のために作成またはインターネットから収集したものです。
 
 This is Cafe_j19419's competitive programming library repository.
 Most of source codes are coded and collected from the Internet for ICPC 2026
